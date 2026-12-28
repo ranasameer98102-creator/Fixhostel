@@ -1,4 +1,4 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <!-- Base application theme. -->
     <style name="Base.Theme.Fixhostel" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
@@ -6,4 +6,10 @@
     </style>
 
     <style name="Theme.Fixhostel" parent="Base.Theme.Fixhostel" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/hostel_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.Fixhostel</item>
+    </style>
 </resources>

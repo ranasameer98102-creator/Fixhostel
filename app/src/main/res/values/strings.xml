@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">fixhostel</string>
+    <string name="hostel_logo_desc">Hostel Logo</string>
+    <string name="hello_world">Hello World!</string>
 </resources>
