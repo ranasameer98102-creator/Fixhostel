@@ -2,4 +2,8 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="yellow_bg">#F2B705</color>
+    <color name="dark_green">#17302B</color>
+    <color name="dark_green_border">#17302B</color>
+    <color name="input_hint">#8817302B</color>
 </resources>

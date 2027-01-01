@@ -2,4 +2,24 @@
     <string name="app_name">fixhostel</string>
     <string name="hostel_logo_desc">Hostel Logo</string>
     <string name="hello_world">Hello World!</string>
+    <string name="app_title">HostelFix</string>
+    <string name="spanner_desc">Spanner Logo</string>
+    <string name="onboarding_headline">Smart\nReporting.\nFaster\nResolving</string>
+    <string name="create_account">Create account</string>
+    <string name="login">Log in</string>
+    <string name="sign_up">Sign up</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="name_hint">Full name</string>
+    <string name="welcome_back">Welcome back!</string>
+    <string name="login_subtitle">Log in to your account to continue</string>
+    <string name="signup_subtitle">Create an account to report hostel issues</string>
+    <string name="error_empty_email">Please enter your email</string>
+    <string name="error_empty_password">Please enter your password</string>
+    <string name="error_empty_name">Please enter your name</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="logged_in_as">Logged in as: %1$s</string>
+    <string name="logout">Log out</string>
+    <string name="back">Back</string>
 </resources>

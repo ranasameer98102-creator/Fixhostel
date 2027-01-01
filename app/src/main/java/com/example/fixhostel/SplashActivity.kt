@@ -39,9 +39,17 @@ class SplashActivity : AppCompatActivity() {
             .setDuration(1000)
             .start()
 
-        Handler(Looper.getMainLooper()).postDelayed({
-            startActivity(Intent(this, MainActivity::class.java))
-            finish()
-        }, 2000L)
+        Handler(Looper.getMainLooper()).postDelayed(
+            {
+                val nextIntent = if (UserSession.isLoggedIn(this)) {
+                    Intent(this, MainActivity::class.java)
+                } else {
+                    Intent(this, OnboardingActivity::class.java)
+                }
+                startActivity(nextIntent)
+                finish()
+            },
+            2000L
+        )
     }
 }
