@@ -41,22 +41,22 @@ class RoleSelectionActivity : AppCompatActivity() {
         val btnCaretaker = findViewById<Button>(R.id.btn_caretaker)
 
         btnStudent.setOnClickListener {
-            saveRoleAndContinue("student", btnStudent, btnCaretaker)
+            startActivity(Intent(this, StudentProfileActivity::class.java))
         }
 
         btnCaretaker.setOnClickListener {
-            saveRoleAndContinue("caretaker", btnStudent, btnCaretaker)
+            saveCaretakerRoleAndContinue(btnStudent, btnCaretaker)
         }
     }
 
-    private fun saveRoleAndContinue(role: String, btnStudent: Button, btnCaretaker: Button) {
+    private fun saveCaretakerRoleAndContinue(btnStudent: Button, btnCaretaker: Button) {
         val currentUser = auth.currentUser ?: return
         btnStudent.isEnabled = false
         btnCaretaker.isEnabled = false
 
         val userMap = hashMapOf(
             "email" to (currentUser.email ?: ""),
-            "role" to role,
+            "role" to "caretaker",
         )
 
         db.collection("users").document(currentUser.uid).set(userMap)

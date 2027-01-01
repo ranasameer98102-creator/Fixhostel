@@ -66,13 +66,7 @@ class LoginActivity : AppCompatActivity() {
                     val userId = authResult.user?.uid ?: ""
                     db.collection("users").document(userId).get()
                         .addOnSuccessListener { document ->
-                            val role = document.getString("role")
-                            val isRoleValid = !role.isNullOrEmpty() && (role == "student" || role == "caretaker")
-                            val targetClass = if (isRoleValid) {
-                                MainActivity::class.java
-                            } else {
-                                RoleSelectionActivity::class.java
-                            }
+                            val targetClass = AuthNavigationHelper.getTargetActivityClass(document)
                             Toast.makeText(this, "Logged in successfully!", Toast.LENGTH_SHORT).show()
                             val intent = Intent(this, targetClass)
                             intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK

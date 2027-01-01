@@ -38,4 +38,12 @@
     <string name="select_role_subtitle">Select your role to complete setup</string>
     <string name="student">Student</string>
     <string name="caretaker">Caretaker</string>
+    <string name="create_profile">Create profile</string>
+    <string name="create_profile_subtitle">Enter your hostel and student details</string>
+    <string name="institute_email_hint">Institute email address</string>
+    <string name="hostel_label">Hostel</string>
+    <string name="block_label">Block</string>
+    <string name="error_invalid_institute_email">Please enter a valid institute email address</string>
+    <string name="error_empty_hostel">Please select a hostel</string>
+    <string name="error_empty_block">Please select a block</string>
 </resources>

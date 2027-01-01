@@ -48,13 +48,7 @@ class SplashActivity : AppCompatActivity() {
                     val db = FirebaseFirestore.getInstance()
                     db.collection("users").document(currentUser.uid).get()
                         .addOnSuccessListener { document ->
-                            val role = document.getString("role")
-                            val isRoleValid = !role.isNullOrEmpty() && (role == "student" || role == "caretaker")
-                            val targetClass = if (isRoleValid) {
-                                MainActivity::class.java
-                            } else {
-                                RoleSelectionActivity::class.java
-                            }
+                            val targetClass = AuthNavigationHelper.getTargetActivityClass(document)
                             startActivity(Intent(this, targetClass))
                             finish()
                         }
