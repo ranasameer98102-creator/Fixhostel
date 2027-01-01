@@ -49,7 +49,7 @@ class SplashActivity : AppCompatActivity() {
                 startActivity(nextIntent)
                 finish()
             },
-            2000L
+            2000L,
         )
     }
 }

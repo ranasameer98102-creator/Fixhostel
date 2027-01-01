@@ -26,53 +26,182 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_logout"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginTop="28dp"
+            android:layout_marginEnd="28dp"
+            android:background="@drawable/bg_button_outline"
+            android:fontFamily="@font/bricolage_grotesque"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:text="@string/logout"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_green"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
         <TextView
             android:id="@+id/tv_welcome"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="28dp"
-            android:layout_marginTop="40dp"
+            android:layout_marginTop="24dp"
             android:layout_marginEnd="28dp"
             android:fontFamily="@font/bricolage_grotesque"
             android:text="@string/hello_world"
             android:textColor="@color/dark_green"
-            android:textSize="32sp"
+            android:textSize="26sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/tv_app_title" />
 
+        <!-- Complaint Form Section -->
         <TextView
-            android:id="@+id/tv_user_email"
+            android:id="@+id/tv_form_title"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="28dp"
-            android:layout_marginTop="12dp"
+            android:layout_marginTop="28dp"
             android:layout_marginEnd="28dp"
             android:fontFamily="@font/bricolage_grotesque"
+            android:text="@string/file_complaint"
             android:textColor="@color/dark_green"
-            android:textSize="18sp"
+            android:textSize="22sp"
+            android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/tv_welcome" />
 
-        <androidx.appcompat.widget.AppCompatButton
-            android:id="@+id/btn_logout"
+        <EditText
+            android:id="@+id/et_complaint_title"
             android:layout_width="0dp"
             android:layout_height="56dp"
             android:layout_marginStart="28dp"
-            android:layout_marginTop="40dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="28dp"
+            android:background="@drawable/bg_input_field"
+            android:fontFamily="@font/bricolage_grotesque"
+            android:hint="@string/complaint_title_hint"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="@color/dark_green"
+            android:textColorHint="@color/input_hint"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_form_title" />
+
+        <EditText
+            android:id="@+id/et_complaint_room"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="28dp"
+            android:background="@drawable/bg_input_field"
+            android:fontFamily="@font/bricolage_grotesque"
+            android:hint="@string/room_number_hint"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="@color/dark_green"
+            android:textColorHint="@color/input_hint"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/et_complaint_title" />
+
+        <EditText
+            android:id="@+id/et_complaint_description"
+            android:layout_width="0dp"
+            android:layout_height="100dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="28dp"
+            android:background="@drawable/bg_input_field"
+            android:fontFamily="@font/bricolage_grotesque"
+            android:gravity="top|start"
+            android:hint="@string/description_hint"
+            android:importantForAutofill="no"
+            android:inputType="textMultiLine"
+            android:padding="16dp"
+            android:textColor="@color/dark_green"
+            android:textColorHint="@color/input_hint"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/et_complaint_room" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_submit_complaint"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="16dp"
             android:layout_marginEnd="28dp"
             android:background="@drawable/bg_button_dark"
             android:fontFamily="@font/bricolage_grotesque"
-            android:text="@string/logout"
+            android:text="@string/submit_complaint"
             android:textAllCaps="false"
             android:textColor="@color/white"
             android:textSize="17sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/tv_user_email" />
+            app:layout_constraintTop_toBottomOf="@id/et_complaint_description" />
+
+        <!-- My Complaints Section -->
+        <TextView
+            android:id="@+id/tv_my_complaints"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="28dp"
+            android:fontFamily="@font/bricolage_grotesque"
+            android:text="@string/my_complaints"
+            android:textColor="@color/dark_green"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btn_submit_complaint" />
+
+        <TextView
+            android:id="@+id/tv_no_complaints"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="28dp"
+            android:fontFamily="@font/bricolage_grotesque"
+            android:text="@string/no_complaints"
+            android:textColor="@color/input_hint"
+            android:textSize="15sp"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_my_complaints" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_complaints"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="28dp"
+            android:nestedScrollingEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_no_complaints" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 

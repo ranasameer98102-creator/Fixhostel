@@ -12,6 +12,7 @@
     <string name="password_hint">Password</string>
     <string name="name_hint">Full name</string>
     <string name="welcome_back">Welcome back!</string>
+    <string name="welcome_user">Welcome, %1$s!</string>
     <string name="login_subtitle">Log in to your account to continue</string>
     <string name="signup_subtitle">Create an account to report hostel issues</string>
     <string name="error_empty_email">Please enter your email</string>
@@ -22,4 +23,15 @@
     <string name="logged_in_as">Logged in as: %1$s</string>
     <string name="logout">Log out</string>
     <string name="back">Back</string>
+    <string name="file_complaint">File a Complaint</string>
+    <string name="complaint_title_hint">Complaint Title (e.g. Fan Not Working)</string>
+    <string name="room_number_hint">Room Number (e.g. B-204)</string>
+    <string name="description_hint">Describe the problem in detail&#8230;</string>
+    <string name="submit_complaint">Submit Complaint</string>
+    <string name="my_complaints">My Complaints</string>
+    <string name="no_complaints">No complaints submitted yet.</string>
+    <string name="error_empty_title">Please enter a complaint title</string>
+    <string name="error_empty_room">Please enter your room number</string>
+    <string name="error_empty_description">Please describe the problem</string>
+    <string name="room_label">Room: %1$s</string>
 </resources>
