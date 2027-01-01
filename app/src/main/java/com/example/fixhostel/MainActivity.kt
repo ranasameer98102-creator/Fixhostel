@@ -61,22 +61,10 @@ class MainActivity : AppCompatActivity() {
         rvComplaints.layoutManager = LinearLayoutManager(this)
         rvComplaints.adapter = adapter
 
-        // Load user name
         val userId = currentUser.uid
-        db.collection("users").document(userId).get()
-            .addOnSuccessListener { document ->
-                val name = document.getString("name")
-                if (!name.isNullOrEmpty()) {
-                    tvWelcome.text = getString(R.string.welcome_user, name)
-                } else if (currentUser.email != null) {
-                    tvWelcome.text = getString(R.string.welcome_user, currentUser.email)
-                }
-            }
-            .addOnFailureListener {
-                if (currentUser.email != null) {
-                    tvWelcome.text = getString(R.string.welcome_user, currentUser.email)
-                }
-            }
+        if (currentUser.email != null) {
+            tvWelcome.text = getString(R.string.welcome_user, currentUser.email)
+        }
 
         // Submit complaint
         btnSubmit.setOnClickListener {
@@ -157,7 +145,7 @@ class MainActivity : AppCompatActivity() {
                             description = doc.getString("description") ?: "",
                             roomNumber = doc.getString("roomNumber") ?: "",
                             status = doc.getString("status") ?: "Pending",
-                            createdAt = doc.getTimestamp("createdAt")
+                            createdAt = doc.getTimestamp("createdAt"),
                         )
                         list.add(c)
                     }

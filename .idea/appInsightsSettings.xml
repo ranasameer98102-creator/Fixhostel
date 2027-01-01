@@ -6,14 +6,6 @@
         <entry key="Firebase Crashlytics">
           <value>
             <InsightsFilterSettings>
-              <option name="connection">
-                <ConnectionSetting>
-                  <option name="appId" value="com.example.fixhostel" />
-                  <option name="mobileSdkAppId" value="1:476033876971:android:754eb849b521ecb00f8fae" />
-                  <option name="projectId" value="fixhostel-93175" />
-                  <option name="projectNumber" value="476033876971" />
-                </ConnectionSetting>
-              </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
               <option name="timeIntervalDays" value="THIRTY_DAYS" />
               <option name="visibilityType" value="ALL" />

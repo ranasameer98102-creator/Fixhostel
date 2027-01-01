@@ -11,6 +11,8 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.firestore.FirebaseFirestore
 
 @SuppressLint("CustomSplashScreen")
 class SplashActivity : AppCompatActivity() {
@@ -41,13 +43,29 @@ class SplashActivity : AppCompatActivity() {
 
         Handler(Looper.getMainLooper()).postDelayed(
             {
-                val nextIntent = if (UserSession.isLoggedIn(this)) {
-                    Intent(this, MainActivity::class.java)
+                val currentUser = FirebaseAuth.getInstance().currentUser
+                if (currentUser != null) {
+                    val db = FirebaseFirestore.getInstance()
+                    db.collection("users").document(currentUser.uid).get()
+                        .addOnSuccessListener { document ->
+                            val role = document.getString("role")
+                            val isRoleValid = !role.isNullOrEmpty() && (role == "student" || role == "caretaker")
+                            val targetClass = if (isRoleValid) {
+                                MainActivity::class.java
+                            } else {
+                                RoleSelectionActivity::class.java
+                            }
+                            startActivity(Intent(this, targetClass))
+                            finish()
+                        }
+                        .addOnFailureListener {
+                            startActivity(Intent(this, RoleSelectionActivity::class.java))
+                            finish()
+                        }
                 } else {
-                    Intent(this, OnboardingActivity::class.java)
+                    startActivity(Intent(this, OnboardingActivity::class.java))
+                    finish()
                 }
-                startActivity(nextIntent)
-                finish()
             },
             2000L,
         )

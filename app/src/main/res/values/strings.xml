@@ -34,4 +34,8 @@
     <string name="error_empty_room">Please enter your room number</string>
     <string name="error_empty_description">Please describe the problem</string>
     <string name="room_label">Room: %1$s</string>
+    <string name="who_are_you">Who are you?</string>
+    <string name="select_role_subtitle">Select your role to complete setup</string>
+    <string name="student">Student</string>
+    <string name="caretaker">Caretaker</string>
 </resources>

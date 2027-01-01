@@ -58,32 +58,11 @@
             app:layout_constraintTop_toBottomOf="@id/tv_signup_title" />
 
         <EditText
-            android:id="@+id/et_name"
-            android:layout_width="0dp"
-            android:layout_height="56dp"
-            android:layout_marginStart="28dp"
-            android:layout_marginTop="24dp"
-            android:layout_marginEnd="28dp"
-            android:background="@drawable/bg_input_field"
-            android:fontFamily="@font/bricolage_grotesque"
-            android:hint="@string/name_hint"
-            android:importantForAutofill="no"
-            android:inputType="textPersonName"
-            android:paddingStart="16dp"
-            android:paddingEnd="16dp"
-            android:textColor="@color/dark_green"
-            android:textColorHint="@color/input_hint"
-            android:textSize="16sp"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/tv_signup_subtitle" />
-
-        <EditText
             android:id="@+id/et_email"
             android:layout_width="0dp"
             android:layout_height="56dp"
             android:layout_marginStart="28dp"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="32dp"
             android:layout_marginEnd="28dp"
             android:background="@drawable/bg_input_field"
             android:fontFamily="@font/bricolage_grotesque"
@@ -97,7 +76,7 @@
             android:textSize="16sp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/et_name" />
+            app:layout_constraintTop_toBottomOf="@id/tv_signup_subtitle" />
 
         <EditText
             android:id="@+id/et_password"
